@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Discord communities partnered with Starry.">
+  <meta name="theme-color" content="#080b19">
+  <title>Partnerships — Starry</title>
+  <link rel="icon" href="assets/images/starry-avatar.webp">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script type="module" defer src="assets/js/app.js"></script>
+  <script type="module" defer src="assets/js/partnerships.js"></script>
+</head>
+<body data-page="partnerships">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="shell nav-shell">
+      <a class="brand" href="index.html"><img src="assets/images/starry-avatar.webp" alt="Starry logo"><span><strong data-bind="general.botName">Starry</strong><small>Discord management bot</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Bot</a>
+        <a class="active" href="partnerships.html">Partnerships</a>
+        <a class="button button-small" data-link="general.inviteLink" href="https://discord.com/oauth2/authorize?client_id=1513589513648345368" target="_blank" rel="noopener">Add Starry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero shell">
+      <div class="subhero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-star">✦</span>STARRY PARTNERS</div>
+        <h1 data-bind="general.partnershipsTitle">Communities worth discovering.</h1>
+        <p data-bind="general.partnershipsText">These live cards are generated from each Discord invite link, so member counts, descriptions, icons and banners stay current automatically.</p>
+      </div>
+      <div class="constellation reveal delay-1" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="section shell partnerships-section">
+      <div class="partner-toolbar reveal">
+        <div><h2>Featured servers</h2><p>Choose a community and join it directly on Discord.</p></div>
+        <span class="live-pill"><i></i> Live Discord data</span>
+      </div>
+      <div class="partner-grid" id="partner-grid" aria-live="polite">
+        <div class="partner-skeleton"></div><div class="partner-skeleton"></div>
+      </div>
+      <div class="empty-state" id="partner-empty" hidden>
+        <span>✦</span><h3>No partnerships published yet.</h3><p>Check back soon for new communities.</p>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="partner-apply reveal">
+        <div><div class="eyebrow"><span class="eyebrow-star">✦</span>PARTNER WITH STARRY</div><h2 data-bind="general.partnerApplyTitle">Want your server featured here?</h2><p data-bind="general.partnerApplyText">Partnership listings are managed by the Starry team. Reach out through the support server or an existing contact channel.</p></div>
+        <a class="button button-primary" data-link="general.inviteLink" href="https://discord.com/oauth2/authorize?client_id=1513589513648345368" target="_blank" rel="noopener">Add Starry first</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand"><a class="brand" href="index.html"><img src="assets/images/starry-avatar.webp" alt=""><span><strong data-bind="general.botName">Starry</strong><small>Discord management bot</small></span></a><p data-bind="general.footerText">A feature-rich Discord bot made to keep communities safe, active and beautifully organised.</p></div>
+      <div><strong>Navigate</strong><a href="index.html">Bot</a><a href="partnerships.html">Partnerships</a></div>
+      <div><strong>Get Starry</strong><a data-link="general.inviteLink" href="https://discord.com/oauth2/authorize?client_id=1513589513648345368" target="_blank" rel="noopener">Invite bot</a><a href="admin.html">Admin login</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span id="year"></span> <span data-bind="general.botName">Starry</span>.</span><span>Not affiliated with Discord Inc.</span></div>
+  </footer>
+</body>
+</html>
